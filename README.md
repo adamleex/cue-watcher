@@ -14,7 +14,7 @@ A local macOS assistant that listens to Zoom audio and alerts you when your name
 
 ## Install
 
-Open the DMG, then drag **Cue Watch.app** into **Applications**. Launch it from Applications.
+Download the Apple Silicon test build from [GitHub Releases](https://github.com/adamleex/cue-watcher/releases/tag/v0.5.0). Open the DMG, then drag **Cue Watch.app** into **Applications**. Launch it from Applications.
 
 The initial test build is locally signed and **not notarized by Apple**. Gatekeeper may block it on another Mac; this is not a seamless public installer yet. An official Developer ID signature and notarization are required for a normal public download experience. The DMG does not install certificates, disable Gatekeeper, or change security settings.
 
