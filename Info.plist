@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>CueWatch</string>
+<key>CFBundleIdentifier</key><string>local.adam.cuewatch</string>
+<key>CFBundleName</key><string>Cue Watch</string>
+<key>CFBundleDisplayName</key><string>Cue Watch</string>
+<key>CFBundleIconFile</key><string>CueWatch.icns</string>
+<key>CFBundleVersion</key><string>7</string>
+<key>CFBundleShortVersionString</key><string>0.5.0</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSSpeechRecognitionUsageDescription</key><string>在本机转录 Zoom 音频，识别是否有人叫你。不会退回云端识别。</string>
+<key>NSAudioCaptureUsageDescription</key><string>获取 Zoom 会议声音，用于本地点名提醒。不保存音频。</string>
+</dict></plist>

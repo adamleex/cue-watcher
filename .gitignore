@@ -1,0 +1,13 @@
+build/
+dist/
+.DS_Store
+.venv/
+models/
+__pycache__/
+
+release/
+VALIDATION.md
+*.pem
+*.p12
+*.key
+.env*
